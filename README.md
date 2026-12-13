@@ -17,8 +17,7 @@ The controller drafts a missile unit, a main battle tank, a scout and a drone, t
 
 ## Numbers
 
-Snapshot 2026-12-13 from the live battle.training API:
-- Public ladder: 101 sets (27W/25L/49D), rating 1228, score 1159, rank 283/500
+- Public ladder: 100 sets (27W/24L/49D), rating 1231, score 1162, rank 277 of 500 (2026-12-13)
 - house-starter on the public ladder: rating 952, score 901 (2026-12-08 public reading)
 - Local test (v5, 160 games vs house bots): 81.3% win rate
 
