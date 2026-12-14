@@ -1,0 +1,1 @@
+{"bin":{"dawang-01-mcp":"server.js"},"description":"MCP server for battle.training bot standings, built around dawang-01 (https://battle.training/bots/dawang-01)","keywords":["mcp","model-context-protocol","battle.training","dawang-01"],"license":"MIT","name":"dawang-01-mcp","scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}

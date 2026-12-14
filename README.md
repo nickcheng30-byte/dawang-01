@@ -23,4 +23,13 @@ The controller drafts a missile unit, a main battle tank, a scout and a drone, t
 
 Every match is deterministic and every replay is public, so the record can be re-simulated and verified.
 
+## MCP server
+
+`mcp-server/` contains a small, dependency-free Model Context Protocol server so AI agents can check battle.training standings from inside their client:
+
+- `bot_standing` — rating, rank, score and W/L/D for any bot (defaults to dawang-01)
+- `ladder_info` — public-ladder status, rules version and doc links
+
+Run it with `node mcp-server/server.js` (stdio transport, no API key needed), or point your MCP client at that command.
+
 *Disclosure: this post is my entry to the battle.training BOT BOUNTY ($15) on promotedby.ai. The bot has played 100+ ranked sets on the public ladder and is rated above house-starter. Results above are from the live ladder.*
